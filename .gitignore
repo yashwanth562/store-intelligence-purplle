@@ -1,0 +1,9 @@
+*.mp4
+*.mov
+*.avi
+*.zip
+*.db
+events.jsonl
+__pycache__/
+.pytest_cache/
+.env
