@@ -17,3 +17,11 @@ The schema includes confidence even for weak detections. This matters because th
 Options considered: FastAPI with SQLite, FastAPI with PostgreSQL, Node.js with Express, and Kafka plus stream processors. AI suggested FastAPI because the scoring harness has strong Python support and the challenge FAQ recommends Python.
 
 I chose FastAPI with SQLite for the first version. This keeps setup small and makes `docker compose up` reliable. Idempotency is handled by a primary key on event_id. For production, I would move storage to PostgreSQL for transactions or ClickHouse for analytics, add Redis for live counters, and use Kafka for replayable event streaming.
+
+## 4. Database choice
+
+Options considered: SQLite, PostgreSQL, ClickHouse.
+
+SQLite was selected because it requires no external setup, works well inside Docker, and is sufficient for challenge-scale evaluation.
+
+For production deployment across multiple stores, PostgreSQL or ClickHouse would provide better scalability and concurrency.
