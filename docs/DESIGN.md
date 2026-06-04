@@ -21,3 +21,11 @@ AI helped compare YOLOv8, RT-DETR, and HOG/OpenCV. I chose an interface that sup
 AI suggested Kafka for event streaming. I overrode that choice for this challenge because Docker Compose acceptance and quick reviewer execution matter more than distributed streaming complexity. JSONL replay plus idempotent ingest proves the same contract.
 
 AI suggested storing precomputed metrics. I chose query-time computation for correctness and simplicity. With higher traffic, I would add rolling aggregates.
+
+## Future Improvements
+
+- Replace simulated detection with YOLOv8 and ByteTrack.
+- Support multi-camera tracking.
+- Add PostgreSQL for large-scale deployment.
+- Add Kafka event streaming.
+- Add machine learning based anomaly detection.
